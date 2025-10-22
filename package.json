@@ -6,7 +6,8 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "minify": "node minify.js"
+    "minify": "node minify.js",
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
@@ -14,5 +15,11 @@
   "devDependencies": {
     "fs-extra": "^11.3.2",
     "html-crush": "^6.1.0"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.0",
+    "bootstrap": "^5.3.8",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
   }
 }
